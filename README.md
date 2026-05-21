@@ -18,6 +18,8 @@ Aplikasi ini akan menampilkan perubahan nilai X, Y, dan Z saat perangkat digerak
 - Android Hardware Sensor API
 
 ## Hasil Layar (Screenshot)
+<img width="597" height="1392" alt="Screenshot 2026-05-22 000404" src="https://github.com/user-attachments/assets/15573569-eecb-4a39-a370-adf444b88b90" />
+
 Saat dijalankan di emulator atau perangkat fisik dengan posisi portrait tegak lurus, aplikasi akan menampilkan angka berikut:
 - **X**: `0.0`
 - **Y**: `9.776321` (Gaya gravitasi)
